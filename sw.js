@@ -1,5 +1,5 @@
-const CACHE = 'child-prayer-v1';
-const ASSETS = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
+const CACHE = 'child-prayer-v2';
+const ASSETS = ['./', './index_prayerforchildren.html', './manifest.json', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
 });
@@ -13,6 +13,6 @@ self.addEventListener('fetch', e => {
       const copy = r.clone();
       caches.open(CACHE).then(c => c.put(e.request, copy));
       return r;
-    }).catch(() => caches.match(e.request).then(m => m || caches.match('./index.html')))
+    }).catch(() => caches.match(e.request).then(m => m || caches.match('./index_prayerforchildren.html')))
   );
 });

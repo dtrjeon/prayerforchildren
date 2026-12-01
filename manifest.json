@@ -2,7 +2,7 @@
   "name": "자녀를 위한 기도문",
   "short_name": "자녀기도문",
   "description": "매일 눈물로 드리는 부모의 기도",
-  "start_url": "./index.html",
+  "start_url": "./index_prayerforchildren.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
